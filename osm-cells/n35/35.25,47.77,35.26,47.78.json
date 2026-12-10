@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.25,"west":47.77,"north":35.26,"east":47.78},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5829759985",35.251,47.77924,"بانک ملی","amenity/bank"],["way/635434698",35.25392,47.77444,"قبرستان","landuse/cemetery"]]}

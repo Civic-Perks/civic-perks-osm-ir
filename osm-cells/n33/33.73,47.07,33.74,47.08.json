@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":33.73,"west":47.07,"north":33.74,"east":47.08},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8391850744",33.73005,47.07009,"دادگاه","amenity/courthouse"],["way/345732969",33.73113,47.07312,"","historic/archaeological_site"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.24,"west":52.32,"north":35.25,"east":52.33},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5977462987",35.24643,52.3206,"موسسه آموزش عالی ادبیان","amenity/college"],["way/722840084",35.24651,52.32055,"","amenity/university"]]}

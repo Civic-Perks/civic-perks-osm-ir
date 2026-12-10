@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.71,"west":50.88,"north":35.72,"east":50.89},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6434555486",35.71759,50.88785,"","amenity/veterinary"],["way/1154060831",35.71795,50.88722,"","amenity/animal_breeding"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":32.48,"west":52.3,"north":32.49,"east":52.31},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6536935948",32.48174,52.30545,"","amenity/drinking_water"],["node/6536917227",32.48188,52.30507,"Gas station","amenity/fuel"]]}

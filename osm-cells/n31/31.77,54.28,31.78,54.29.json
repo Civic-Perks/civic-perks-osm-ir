@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":31.77,"west":54.28,"north":31.78,"east":54.29},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7800038385",31.77169,54.28574,"دوربین","amenity/police"],["node/7800532786",31.77288,54.2884,"دوربین کنترل سرعت","highway/speed_camera"]]}

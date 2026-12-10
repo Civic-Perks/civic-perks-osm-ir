@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":32.01,"west":48.52,"north":32.02,"east":48.53},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6208206390",32.01037,48.52239,"","amenity/place_of_worship"],["way/793305010",32.0105,48.52212,"","historic/archaeological_site"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":30.35,"west":52.23,"north":30.36,"east":52.24},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6389605744",30.35052,52.23757,"داروخانه","amenity/pharmacy"],["way/682307383",30.35235,52.23944,"خانه بهداشت","amenity/clinic"]]}
